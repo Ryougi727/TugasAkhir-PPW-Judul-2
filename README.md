@@ -24,6 +24,7 @@ Selain itu, dilakukan eksperimen styling pada branch terpisah (`eksperimen-styli
 Ubah isi file index.html dan styles.css.
 Tambahkan proyek atau pengalaman baru di bagian “Projects”.
 Lakukan commit setiap perubahan penting:
+```bash
 git add .
 git commit -m "Menambahkan proyek baru"
 git push
